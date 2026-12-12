@@ -1,4 +1,4 @@
-# Ascent AI Technologies — Bilingual Virtual Assistant
+# Ascent AI Technologies — Virtual Assistant
 
 A responsive **English & Tamil (தமிழ்)** AI Virtual Assistant for **Ascent AI Technologies**, built with **HTML, CSS, JavaScript**, **Python FastAPI**, **Google Gemini (`google-genai`)**, **MediaRecorder + Gemini Speech-to-Text**, and **Microsoft Edge Neural TTS (`edge-tts`)**.
 
