@@ -1,0 +1,2136 @@
+{
+  "company": {
+    "name": "Ascent AI Technologies",
+    "tagline": "Accelerate with AI — The world's most thoughtful platform to learn AI — from foundations to frontier.",
+    "website": "https://ascentaitech.com/",
+    "email": "Not specified on the official website (contact form available at https://ascentaitech.com/contact)",
+    "phone": "+91 7603 999 074 | +91 6383 199 074",
+    "location": "57/1 Bharathidasan Road, Cantonment, Tiruchirappalli 620001",
+    "about": "Ascent AI Technologies designs structured, practical, hands-on AI courses for students, software professionals, and organizations—bridging research and real-world software implementation through coding environments, production RAG pipelines, and mentor-led instruction.",
+    "mission": "To democratize advanced AI education by delivering rigorous, accessible, and deeply practical training that transforms learners into confident AI practitioners, engineers, and innovative leaders.",
+    "vision": "To be the global benchmark for practical AI and modern software engineering education, powering the workforce that builds and deploys tomorrow's intelligent enterprise ecosystems.",
+    "highlights": [
+      "Structured Learning",
+      "Hands-On Projects",
+      "AI-Focused Curriculum",
+      "Industry-Aligned Curriculum",
+      "Mentor-Led Learning",
+      "Project Portfolio",
+      "Career Services",
+      "Flexible Learning Paths (Technical and Non-Technical)",
+      "Cryptographically Verified Credentials (RSA-2048 Signed)",
+      "Powered by Amazon Web Services (AWS) Cloud infrastructure"
+    ]
+  },
+  "learning_paths": [
+    {
+      "name": "Start with Programming",
+      "sequence": [
+        "Python Programming",
+        "Python with Frameworks — Flask & Django",
+        "Database Connectivity with SQL Mastery",
+        "AI Full Stack Developer"
+      ]
+    },
+    {
+      "name": "Become an AI Engineer",
+      "sequence": [
+        "Python Programming",
+        "Machine Learning & Deep Learning",
+        "Generative AI & Prompt Engineering Mastery",
+        "LangChain & RAG",
+        "AI Engineer"
+      ]
+    },
+    {
+      "name": "Build Production AI",
+      "sequence": [
+        "AI Engineer",
+        "LangChain & RAG",
+        "AI Full Stack Developer",
+        "Forward Deployed Engineer"
+      ]
+    },
+    {
+      "name": "Understand AI",
+      "sequence": [
+        "AI for Everyone",
+        "AI Ethics",
+        "AI for Business and Management",
+        "AI for Data Reporting"
+      ]
+    }
+  ],
+  "career_pathways": [
+    {
+      "pathway": "GenAI & Prompt Engineering",
+      "target_role": "GenAI & Prompt Specialist",
+      "capstone": "Build an Enterprise Multi-Step Prompt Automation Pipeline with Output Guardrails & Tool Calling",
+      "course_url": "https://ascentaitech.com/courses/generative-ai-and-prompt-engineering-mastery"
+    },
+    {
+      "pathway": "AI Engineer",
+      "target_role": "Senior AI Engineer",
+      "capstone": "Architect and Deploy an Enterprise Autonomous Support Agent with Hybrid RAG & vLLM Inference Pipeline",
+      "course_url": "https://ascentaitech.com/courses/ai-engineer"
+    },
+    {
+      "pathway": "Forward Deployed Engineer",
+      "target_role": "Forward Deployed AI Engineer",
+      "capstone": "Simulated Client Discovery, Architecture Blueprint, Rapid Prototype & Production Handoff Deployment",
+      "course_url": "https://ascentaitech.com/courses/forward-deployed-engineer"
+    }
+  ],
+  "tools_and_frameworks": {
+    "llms_and_gen_ai": [
+      "ChatGPT",
+      "Gemini",
+      "Claude",
+      "Perplexity",
+      "Notion AI",
+      "Grammarly",
+      "Jasper AI",
+      "NotebookLM",
+      "Microsoft Copilot",
+      "Grok",
+      "DeepSeek",
+      "Meta AI",
+      "Mistral AI"
+    ],
+    "frameworks_and_creative_tools": [
+      "Midjourney",
+      "Canva",
+      "v0 by Vercel",
+      "Cursor",
+      "GitHub Copilot",
+      "Kling AI"
+    ],
+    "mlops_and_cloud": [
+      "Zapier",
+      "ElevenLabs",
+      "Runway",
+      "Hugging Face",
+      "Docker",
+      "n8n"
+    ]
+  },
+  "courses": [
+    {
+      "id": "python-programming",
+      "slug": "python-programming",
+      "name": "Python Programming",
+      "category": "Technical",
+      "tags": [
+        "Python",
+        "OOP",
+        "Scripting",
+        "Data Structures"
+      ],
+      "description": "Build a strong foundation in Python programming through practical, hands-on learning. Build a strong foundation in Python programming through practical, hands-on learning. Learn Python from the fundamentals and gradually move into real-world programming concepts and projects.",
+      "short_description": "Build a strong foundation in Python programming through practical, hands-on learning.",
+      "course_objectives": [
+        "Master Python programming syntax, data types, and logical flow control",
+        "Work effectively with core data structures including lists, dictionaries, tuples, and sets",
+        "Write modular, reusable code using functions, custom modules, and standard libraries",
+        "Apply Object-Oriented Programming (OOP) concepts to structure scalable software",
+        "Implement robust error handling and file I/O operations",
+        "Solve computational problems and build real-world beginner-to-intermediate projects"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Python Fundamentals",
+          "subtopics": [
+            "Syntax, variables & data types",
+            "Standard I/O & type conversion",
+            "Operators & expressions"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Control Flow & Logic",
+          "subtopics": [
+            "if / elif / else conditions",
+            "for & while loops",
+            "Loop controls & nested logic"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Core Data Structures",
+          "subtopics": [
+            "Lists, tuples, sets & dictionaries",
+            "Slicing, indexing & lookups",
+            "String formatting & manipulation"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Functions & Error Handling",
+          "subtopics": [
+            "Functions, arguments & return values",
+            "Lambda, map() & filter()",
+            "Modules, packages & try/except"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Object-Oriented Programming",
+          "subtopics": [
+            "Classes, objects & constructors",
+            "Inheritance & polymorphism",
+            "Modular OOP architecture"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Practical Projects & File I/O",
+          "subtopics": [
+            "File handling (TXT, CSV, JSON)",
+            "Algorithmic problem solving",
+            "Python capstone project"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Python Programming",
+        "OOP",
+        "Data Structures",
+        "Modular Design",
+        "File I/O",
+        "Algorithmic Problem Solving"
+      ],
+      "learning_outcomes": [
+        "Write clean, idiomatic Python programs with confidence",
+        "Solve algorithmic problems and debug code systematically",
+        "Structure applications using OOP principles and modular design",
+        "Build practical scripts to handle data files and automate routine tasks",
+        "Seamlessly transition to advanced AI, ML, and web backend domains"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic computer literacy",
+        "No prior programming experience required"
+      ],
+      "target_audience": [
+        "Absolute beginners with no prior programming experience",
+        "Students and professionals transitioning into software engineering or data disciplines",
+        "Professionals aiming to automate workflows and scripting tasks",
+        "Learners building the essential programming foundation required for AI and Data Science"
+      ],
+      "source_url": "https://ascentaitech.com/courses/python-programming"
+    },
+    {
+      "id": "machine-learning-deep-learning",
+      "slug": "machine-learning-deep-learning",
+      "name": "Machine Learning & Deep Learning",
+      "category": "Technical",
+      "tags": [
+        "Machine Learning",
+        "Deep Learning",
+        "PyTorch",
+        "Neural Networks",
+        "Scikit-Learn"
+      ],
+      "description": "Master classical machine learning algorithms, model evaluation, and foundational deep learning architectures with practical Python projects. Master the principles and practices of modern Machine Learning and Deep Learning. From exploratory data analysis and feature engineering to supervised algorithms, clustering, and convolutional neural networks, this course delivers hands-on experience across the machine learning lifecycle.",
+      "short_description": "Master classical machine learning algorithms, model evaluation, and foundational deep learning architectures with practical Python projects.",
+      "course_objectives": [
+        "Understand the end-to-end Machine Learning lifecycle from problem formulation to model evaluation",
+        "Manipulate, clean, and visualize data using NumPy, Pandas, Matplotlib, and Seaborn",
+        "Build and optimize regression, classification, and tree-based supervised learning models",
+        "Evaluate model performance using precision, recall, F1-score, ROC-AUC, and regression metrics",
+        "Discover hidden structures with unsupervised learning techniques including K-Means and PCA",
+        "Understand deep learning mechanics including activation functions, backpropagation, and CNNs"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "ML Foundations & Workflow",
+          "subtopics": [
+            "ML types: Supervised, unsupervised & RL",
+            "End-to-end ML lifecycle & data splits"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Scientific Python Stack",
+          "subtopics": [
+            "NumPy vectorized computing",
+            "Pandas data manipulation",
+            "Matplotlib & Seaborn visualization"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Preprocessing & Feature Engineering",
+          "subtopics": [
+            "Handling missing data & outliers",
+            "Encoding, scaling & normalization",
+            "Feature selection & engineering"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Supervised Regression",
+          "subtopics": [
+            "Linear & multiple regression",
+            "Gradient descent & loss functions",
+            "Evaluation metrics: MAE, RMSE, R²"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Supervised Classification",
+          "subtopics": [
+            "Logistic regression & decision boundaries",
+            "Decision trees & Random Forests",
+            "SVM & K-Nearest Neighbors"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Model Evaluation & Tuning",
+          "subtopics": [
+            "Confusion matrix, precision, recall & F1",
+            "ROC-AUC curves & threshold tuning",
+            "K-fold cross-validation & GridSearchCV"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Unsupervised Learning & PCA",
+          "subtopics": [
+            "K-Means, DBSCAN & clustering",
+            "Dimensionality reduction with PCA"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Deep Learning & Neural Networks",
+          "subtopics": [
+            "Neural network architecture & activations",
+            "Backpropagation & loss optimizers",
+            "CNNs & image classification"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Machine Learning",
+        "Deep Learning",
+        "Scikit-Learn",
+        "NumPy & Pandas",
+        "Data Preprocessing",
+        "Model Evaluation",
+        "Neural Networks"
+      ],
+      "learning_outcomes": [
+        "Clean, preprocess, and engineer features from tabular datasets",
+        "Train, evaluate, and tune supervised ML models using Scikit-Learn",
+        "Implement clustering and dimensionality reduction pipelines",
+        "Build foundational deep learning models for classification tasks",
+        "Deliver a complete, documented machine learning capstone project"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic Python programming familiarity",
+        "Basic understanding of algebra and statistics"
+      ],
+      "target_audience": [
+        "Software developers and programmers transitioning into Machine Learning and Data Science",
+        "Data analysts and STEM graduates wanting to build predictive models",
+        "AI enthusiasts who want a rigorous mathematical and practical foundation in ML and DL"
+      ],
+      "source_url": "https://ascentaitech.com/courses/machine-learning-deep-learning"
+    },
+    {
+      "id": "python-frameworks-flask-django",
+      "slug": "python-frameworks-flask-django",
+      "name": "Python with Frameworks — Flask & Django",
+      "category": "Technical",
+      "tags": [
+        "Python",
+        "Flask",
+        "Django",
+        "REST APIs",
+        "SQLAlchemy",
+        "ORM"
+      ],
+      "description": "Build modern, scalable web applications and REST APIs using Python's leading frameworks: Flask and Django. Become a versatile Python backend web developer by mastering both microframework and full-stack paradigms. Learn to build lightweight REST APIs with Flask and architect scalable, data-driven web applications with Django's robust ecosystem.",
+      "short_description": "Build modern, scalable web applications and REST APIs using Python's leading frameworks: Flask and Django.",
+      "course_objectives": [
+        "Architect lightweight RESTful APIs and microservices using Flask and SQLAlchemy",
+        "Build complex, database-driven web applications using Django's full-stack architecture",
+        "Model relational data and execute queries efficiently using Django ORM and migrations",
+        "Implement secure user authentication, password hashing, session management, and permissions",
+        "Integrate Jinja2 and Django template engines to render responsive, dynamic web views",
+        "Evaluate architectural tradeoffs to choose between Flask and Django for real-world projects"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Flask Core & Routing",
+          "subtopics": [
+            "Microframework setup & project layout",
+            "Dynamic routing & HTTP methods",
+            "Requests, responses & status codes"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Templating & Form Handling",
+          "subtopics": [
+            "Jinja2 templating & template inheritance",
+            "Form validation & CSRF security",
+            "Static assets & flash messaging"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "REST APIs with Flask",
+          "subtopics": [
+            "RESTful endpoint design",
+            "JSON serialization & status codes",
+            "Custom error handlers & API testing"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Flask Database & Auth",
+          "subtopics": [
+            "SQLAlchemy ORM & relationships",
+            "Schema migrations with Flask-Migrate",
+            "User auth, hashing & session security"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Django Architecture & Setup",
+          "subtopics": [
+            "Django MVT architecture & settings",
+            "App structure & URL dispatching",
+            "Request lifecycle & base views"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Django Models & ORM",
+          "subtopics": [
+            "Schema modeling & relationships",
+            "Database migrations workflow",
+            "QuerySet filtering & aggregations"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Django Views, Forms & Admin",
+          "subtopics": [
+            "Class-Based Views (CBVs)",
+            "ModelForms & automated validation",
+            "Django Admin customization & permissions"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Framework Comparison & Capstone",
+          "subtopics": [
+            "Flask vs. Django architectural tradeoffs",
+            "Production REST API design",
+            "Full-stack database web app capstone"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Flask Development",
+        "Django Framework",
+        "RESTful API Design",
+        "SQLAlchemy & Django ORM",
+        "Authentication & Security",
+        "Relational Database Modeling"
+      ],
+      "learning_outcomes": [
+        "Design and deploy production-grade REST APIs in Flask",
+        "Develop secure, database-backed web applications with Django",
+        "Leverage ORM tools to model complex relational data without raw SQL vulnerabilities",
+        "Implement robust user authentication, authorization, and session security",
+        "Confidently choose and implement the right Python web framework for any software project"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Proficiency in Python fundamentals (functions, OOP, error handling)",
+        "Basic knowledge of HTML and web concepts"
+      ],
+      "target_audience": [
+        "Python developers wanting to build backend web applications and REST APIs",
+        "Frontend developers looking to build full-stack web applications with Python",
+        "Software engineering students building portfolio projects for web development roles"
+      ],
+      "source_url": "https://ascentaitech.com/courses/python-frameworks-flask-django"
+    },
+    {
+      "id": "sql-database-connectivity",
+      "slug": "sql-database-connectivity",
+      "name": "Database Connectivity with SQL Mastery",
+      "category": "Technical",
+      "tags": [
+        "SQL",
+        "Database Design",
+        "PostgreSQL",
+        "Python DB-API",
+        "Query Optimization"
+      ],
+      "description": "Master relational database modeling, complex SQL queries, transaction management, and programmatic database connectivity in Python. Data is the foundation of every modern application. Master relational databases from foundational CRUD operations and complex joins to performance indexing, transactions, and programmatic Python integration with industry-standard database drivers.",
+      "short_description": "Master relational database modeling, complex SQL queries, transaction management, and programmatic database connectivity in Python.",
+      "course_objectives": [
+        "Design and create normalized relational database schemas with primary and foreign keys",
+        "Write advanced SQL queries using aggregations, subqueries, and multi-table joins",
+        "Perform comprehensive CRUD operations with constraints, checks, and default values",
+        "Optimize query execution speed using database indexes and query plan analysis (EXPLAIN)",
+        "Manage transactional consistency and data integrity with ACID principles, COMMIT, and ROLLBACK",
+        "Connect Python applications to SQL databases securely using parameterized queries and connection pools"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Relational Modeling & Schema Design",
+          "subtopics": [
+            "Relational concepts: tables, rows & keys",
+            "Entity-Relationship (ER) modeling",
+            "Primary, foreign & unique keys"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "SQL Queries & Filtering",
+          "subtopics": [
+            "SELECT, DISTINCT & column aliases",
+            "WHERE filters, operators & pattern matching",
+            "Sorting & pagination (ORDER BY, LIMIT)"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "CRUD Operations",
+          "subtopics": [
+            "INSERT (single & bulk records)",
+            "UPDATE with conditional logic",
+            "DELETE vs. TRUNCATE operations"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Aggregations & Summaries",
+          "subtopics": [
+            "Aggregate functions (COUNT, SUM, AVG)",
+            "GROUP BY & multi-column grouping",
+            "Filtering aggregates with HAVING"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "SQL Joins & Multi-Table Queries",
+          "subtopics": [
+            "INNER, LEFT & RIGHT JOINs",
+            "FULL OUTER, cross & self joins",
+            "Relational query construction"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Subqueries, Views & Constraints",
+          "subtopics": [
+            "Scalar, correlated & nested subqueries",
+            "SQL Views for reusable queries",
+            "Schema constraints & normalization (3NF)"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Indexing & ACID Transactions",
+          "subtopics": [
+            "B-Tree & composite indexes",
+            "Query profiling with EXPLAIN",
+            "ACID properties, COMMIT & ROLLBACK"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Python Database Connectivity",
+          "subtopics": [
+            "DB-API drivers & connection management",
+            "Parameterized queries (SQLi prevention)",
+            "Python database-backed CRUD capstone"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "SQL Querying",
+        "Relational Database Design",
+        "Schema Normalization",
+        "Indexing & Optimization",
+        "Transaction Management (ACID)",
+        "Python Database Drivers"
+      ],
+      "learning_outcomes": [
+        "Construct normalized relational schemas optimized for real-world application workflows",
+        "Write fluent, complex SQL queries to extract and summarize enterprise data",
+        "Diagnose and accelerate slow queries using indexes and execution plans",
+        "Build secure Python backend modules that interact safely with relational databases",
+        "Maintain strict data integrity using transactional rollback and ACID safeguards"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic computer literacy",
+        "Introductory Python knowledge recommended for connectivity modules"
+      ],
+      "target_audience": [
+        "Aspiring backend and full-stack developers requiring relational database mastery",
+        "Data analysts and engineers needing to extract and manipulate structured datasets",
+        "Software developers transitioning to production-grade database-backed systems"
+      ],
+      "source_url": "https://ascentaitech.com/courses/sql-database-connectivity"
+    },
+    {
+      "id": "ai-engineer",
+      "slug": "ai-engineer",
+      "name": "AI Engineer",
+      "category": "Technical",
+      "tags": [
+        "LLMs",
+        "RAG",
+        "PyTorch",
+        "Agents",
+        "Fine-Tuning",
+        "MLOps"
+      ],
+      "description": "Architect, build, and deploy production-grade AI systems, LLM pipelines, and intelligent agents. Become an industry-ready AI Engineer capable of architecting and deploying end-to-end intelligent systems. Master the full stack of modern AI: from deep learning foundations and LLM architectures to Retrieval-Augmented Generation (RAG), autonomous agents, model fine-tuning, and scalable production deployment.",
+      "short_description": "Architect, build, and deploy production-grade AI systems, LLM pipelines, and intelligent agents.",
+      "course_objectives": [
+        "Architect production-grade LLM applications using modern orchestration frameworks",
+        "Implement end-to-end Retrieval-Augmented Generation (RAG) with vector databases and semantic search",
+        "Build autonomous AI agents capable of planning, reasoning, and calling external APIs and tools",
+        "Fine-tune open-source LLMs using Parameter-Efficient Fine-Tuning (PEFT, LoRA, QLoRA)",
+        "Deploy, optimize, and serve AI models using FastAPI, Docker, and inference optimization tools",
+        "Implement LLM observability, evaluation, latency optimization, and cost-control strategies"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Core AI & Machine Learning",
+          "subtopics": [
+            "NumPy, Pandas & Scikit-learn stack",
+            "Supervised & unsupervised ML pipelines",
+            "Model evaluation & cross-validation"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Deep Learning & Neural Networks",
+          "subtopics": [
+            "Network architectures, weights & activations",
+            "Backpropagation & loss optimization",
+            "PyTorch model development"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "NLP & Transformers",
+          "subtopics": [
+            "Tokenization & dense word embeddings",
+            "Attention mechanism & Transformers",
+            "Hugging Face pre-trained pipelines"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "LLMs & Prompt Engineering",
+          "subtopics": [
+            "LLM architectures & context windows",
+            "Zero-shot, few-shot & Chain-of-Thought",
+            "OpenAI, Anthropic & open-source APIs"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Retrieval-Augmented Generation (RAG)",
+          "subtopics": [
+            "Document chunking & vector embeddings",
+            "ChromaDB, Pinecone & FAISS stores",
+            "LangChain semantic retrieval chains"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "AI Agents & Tool Calling",
+          "subtopics": [
+            "ReAct reasoning loops & agent planning",
+            "Function calling & external API integration",
+            "Multi-agent workflows with LangGraph"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Fine-Tuning & Model Adaptation",
+          "subtopics": [
+            "Fine-tuning vs. Prompting vs. RAG",
+            "PEFT, LoRA & QLoRA techniques",
+            "Instruction tuning & dataset formatting"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Production AI & MLOps",
+          "subtopics": [
+            "Model serving with FastAPI & vLLM",
+            "Docker containerization for AI models",
+            "Observability, tracing & latency tuning",
+            "End-to-end production AI capstone"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "LLM Orchestration",
+        "RAG Architecture",
+        "Vector Databases",
+        "AI Agents",
+        "Model Fine-Tuning (PEFT/LoRA)",
+        "Production MLOps"
+      ],
+      "learning_outcomes": [
+        "Architect and deploy end-to-end production AI applications powered by LLMs",
+        "Build enterprise-ready RAG systems with high retrieval accuracy and minimal hallucination",
+        "Develop autonomous agents that interact with APIs, databases, and external tools",
+        "Fine-tune open-weight models for domain-specific tasks with custom datasets",
+        "Deploy scalable AI microservices with observability, caching, and rate limiting"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Intermediate Python programming",
+        "Foundational knowledge of machine learning concepts",
+        "Familiarity with APIs and command-line tools"
+      ],
+      "target_audience": [
+        "Software engineers and backend developers transitioning into AI Engineering",
+        "Data scientists wanting to build and deploy production LLM applications",
+        "Technical architects designing enterprise AI solutions and autonomous agents"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-engineer"
+    },
+    {
+      "id": "langchain-rag",
+      "slug": "langchain-rag",
+      "name": "LangChain & RAG",
+      "category": "Technical",
+      "tags": [
+        "LangChain",
+        "RAG",
+        "Vector DB",
+        "ChromaDB",
+        "Embeddings",
+        "LLM"
+      ],
+      "description": "Build production-ready Retrieval-Augmented Generation (RAG) pipelines and LLM applications using LangChain and vector databases. Bridge the gap between static LLMs and private enterprise data. Master the complete RAG engineering workflow: from document parsing and chunking to semantic embeddings, vector database indexing, retrieval chains, and advanced re-ranking techniques using LangChain.",
+      "short_description": "Build production-ready Retrieval-Augmented Generation (RAG) pipelines and LLM applications using LangChain and vector databases.",
+      "course_objectives": [
+        "Understand why LLMs require external knowledge grounding to eliminate hallucination",
+        "Build complete document ingestion pipelines for PDFs, web pages, Markdown, and structured data",
+        "Generate, evaluate, and optimize dense vector embeddings using leading embedding models",
+        "Store, index, and query embeddings using vector stores including ChromaDB, FAISS, and cloud vector DBs",
+        "Construct composable chains and runnables using LangChain Expression Language (LCEL)",
+        "Implement advanced RAG architectures including multi-query retrieval, contextual compression, and reranking"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "LLM Limitations & External Grounding",
+          "subtopics": [
+            "Context limits & knowledge cutoffs",
+            "Eliminating hallucinations with grounding",
+            "RAG vs. Fine-Tuning decision framework"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "RAG Pipeline Architecture",
+          "subtopics": [
+            "End-to-end workflow: Ingest to Generate",
+            "Document parsers (PDF, Markdown, HTML)",
+            "Chunking strategies & token overlap"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Embeddings & Semantic Search",
+          "subtopics": [
+            "Dense vector representations & models",
+            "Cosine, Euclidean & dot product distance",
+            "Selecting domain-specific embedding models"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Vector Databases & Indexing",
+          "subtopics": [
+            "Vector stores: ChromaDB & FAISS",
+            "Vector indexing & similarity search",
+            "Metadata filtering & hybrid search"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "LangChain & LCEL",
+          "subtopics": [
+            "Prompt templates & structured output parsers",
+            "LangChain Expression Language (LCEL)",
+            "Retrieval chains & conversation memory"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "End-to-End RAG Systems",
+          "subtopics": [
+            "Multi-document Q&A with citations",
+            "Conversational RAG with chat history",
+            "Streaming tokens & UI integration"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Advanced Retrieval & Optimization",
+          "subtopics": [
+            "Contextual compression & reranking",
+            "Multi-query & parent-document retrieval",
+            "RAG evaluation: relevance & faithfulness"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Production Deployment & Security",
+          "subtopics": [
+            "Error handling, fallbacks & rate limits",
+            "Data privacy & security guardrails",
+            "Enterprise knowledge assistant capstone"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "LangChain Framework",
+        "RAG Pipeline Architecture",
+        "Vector Embeddings",
+        "ChromaDB & FAISS",
+        "Semantic Search",
+        "Advanced Retrieval Strategies"
+      ],
+      "learning_outcomes": [
+        "Build and evaluate reliable question-answering systems over unstructured documents",
+        "Select optimal chunking strategies and embedding models for specific data domains",
+        "Deploy vector search pipelines with hybrid search and metadata filtering",
+        "Orchestrate complex LLM workflows using modern LangChain (LCEL) architecture",
+        "Deliver a working knowledge-base assistant with citation transparency and hallucination controls"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Proficiency in Python programming",
+        "Basic understanding of LLM APIs and prompt construction"
+      ],
+      "target_audience": [
+        "Software engineers building document Q&A, knowledge base search, and search assistants",
+        "AI developers seeking practical mastery of the LangChain ecosystem and vector databases",
+        "Data professionals implementing enterprise semantic search over private documents"
+      ],
+      "source_url": "https://ascentaitech.com/courses/langchain-rag"
+    },
+    {
+      "id": "forward-deployed-engineer",
+      "slug": "forward-deployed-engineer",
+      "name": "Forward Deployed Engineer",
+      "category": "Technical",
+      "tags": [
+        "Enterprise AI",
+        "Client Solutions",
+        "Integration",
+        "Prototyping",
+        "Architecture",
+        "Deployment"
+      ],
+      "description": "Bridge the gap between bleeding-edge AI technology and real-world enterprise deployment at client sites. Become the critical bridge between cutting-edge AI technology and high-impact enterprise deployment. Forward Deployed Engineers (FDEs) work on the frontlines with clients — scoping complex technical requirements, integrating AI into existing enterprise workflows, building rapid prototypes, and ensuring production reliability in mission-critical environments.",
+      "short_description": "Bridge the gap between bleeding-edge AI technology and real-world enterprise deployment at client sites.",
+      "course_objectives": [
+        "Understand the FDE role and how it differs from traditional software engineering and consulting",
+        "Scope, design, and architect AI solutions that solve high-value enterprise business problems",
+        "Rapidly prototype and demonstrate proof-of-concept AI applications for client stakeholders",
+        "Integrate AI models and pipelines into complex, existing enterprise IT infrastructure and APIs",
+        "Address enterprise-grade security, data privacy, compliance, and governance requirements",
+        "Communicate complex technical concepts effectively to both engineering and executive audiences"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "The FDE Role & Engagement Model",
+          "subtopics": [
+            "FDE vs. Software Engineer vs. Architect",
+            "Client scoping & technical feasibility",
+            "Translating business goals into AI architectures"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Enterprise System Integration",
+          "subtopics": [
+            "Legacy enterprise IT & data pipelines",
+            "REST APIs, GraphQL & webhooks",
+            "Auth & security: OAuth2, SAML & RBAC"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Rapid Prototyping & Demos",
+          "subtopics": [
+            "Scoping & building rapid AI POCs",
+            "Pre-built APIs vs. custom models",
+            "Interactive UI prototypes (Streamlit, React)"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Enterprise Data Engineering",
+          "subtopics": [
+            "ETL/ELT pipelines for unstructured data",
+            "Data cleaning, deduplication & normalization",
+            "PII redaction & GDPR/HIPAA compliance"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Hybrid Cloud & On-Prem Deployment",
+          "subtopics": [
+            "Cloud architectures (AWS, GCP, Azure)",
+            "On-premise & air-gapped deployments",
+            "Docker containerization & Kubernetes"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Client Management & Communication",
+          "subtopics": [
+            "Executive presentations & demos",
+            "Technical specs & architecture documentation",
+            "Client workshops & user onboarding"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Security, Compliance & Governance",
+          "subtopics": [
+            "Enterprise encryption at rest & in transit",
+            "SOC2, ISO 27001 & data governance",
+            "Model monitoring & audit trails"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Client Engagement Capstone",
+          "subtopics": [
+            "Simulated client discovery & scoping",
+            "Architecture blueprint & working prototype",
+            "Deployment plan, SLA & client handoff"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Enterprise AI Integration",
+        "Rapid Prototyping",
+        "Solution Architecture",
+        "Client Technical Communication",
+        "Data Pipeline Engineering",
+        "Production Deployment"
+      ],
+      "learning_outcomes": [
+        "Lead technical discovery sessions and translate complex client requirements into actionable AI architectures",
+        "Build and deliver rapid, interactive AI prototypes that demonstrate clear business value",
+        "Integrate AI solutions seamlessly into legacy enterprise infrastructure and modern cloud platforms",
+        "Navigate enterprise security, compliance, and data privacy requirements with confidence",
+        "Deliver successful, production-grade AI deployments that drive measurable client ROI"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Strong programming fundamentals (Python or TypeScript)",
+        "Familiarity with web APIs and cloud concepts",
+        "Interest in client-facing technical problem solving"
+      ],
+      "target_audience": [
+        "Software engineers who enjoy working closely with clients and seeing direct business impact",
+        "Solutions architects and technical consultants expanding into AI technologies",
+        "AI engineers who want to specialize in high-touch, mission-critical enterprise deployments"
+      ],
+      "source_url": "https://ascentaitech.com/courses/forward-deployed-engineer"
+    },
+    {
+      "id": "generative-ai-and-prompt-engineering-mastery",
+      "slug": "generative-ai-and-prompt-engineering-mastery",
+      "name": "Generative AI & Prompt Engineering Mastery",
+      "category": "Technical",
+      "tags": [
+        "GenAI",
+        "Prompt Engineering",
+        "LLMs",
+        "Multimodal",
+        "Productivity",
+        "Automation"
+      ],
+      "description": "Master advanced prompt engineering, LLM capabilities, multimodal AI, and AI-powered workflows. Unlock the full power of modern Generative AI. This comprehensive course takes you from the fundamentals of Large Language Models to advanced prompt engineering techniques, multimodal AI applications, automated workflows, and enterprise GenAI integration.",
+      "short_description": "Master advanced prompt engineering, LLM capabilities, multimodal AI, and AI-powered workflows.",
+      "course_objectives": [
+        "Understand how Large Language Models work, including tokens, attention, and parameters",
+        "Master proven prompting techniques: Zero-shot, Few-shot, Chain-of-Thought, and ReAct",
+        "Design structured system prompts that reliably produce desired formats (JSON, Markdown, code)",
+        "Work with multimodal AI models for image generation, visual analysis, and audio processing",
+        "Build AI-augmented workflows that 10x your productivity across writing, coding, and analysis",
+        "Integrate GenAI APIs into applications with parameters like temperature, top-p, and tool calling"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "GenAI & LLM Foundations",
+          "subtopics": [
+            "Generative vs. discriminative models",
+            "Tokens, attention & next-token prediction",
+            "Model landscape: GPT-4, Claude, Gemini & OSS"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Core Prompting Techniques",
+          "subtopics": [
+            "Prompt structure: Role, context, task & constraints",
+            "Zero-shot & few-shot prompting",
+            "Chain-of-Thought (CoT) reasoning prompts"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Advanced Cognitive Prompting",
+          "subtopics": [
+            "Tree-of-Thoughts & step-by-step logic",
+            "Persona simulation & role prompting",
+            "Multi-step prompt chaining"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "System Prompts & Output Guardrails",
+          "subtopics": [
+            "Enforcing behavioral system prompts",
+            "Structured outputs: JSON, YAML & tables",
+            "Defending against injection & jailbreaks"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Multimodal Generative AI",
+          "subtopics": [
+            "Vision models & image understanding",
+            "AI image generation: DALL-E & Midjourney",
+            "Audio synthesis & speech-to-text pipelines"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "AI-Powered Workflow Automation",
+          "subtopics": [
+            "AI coding: Copilot, Cursor & ChatGPT",
+            "Research, writing & summarization workflows",
+            "Building reusable team prompt libraries"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Enterprise APIs & Tool Integration",
+          "subtopics": [
+            "LLM APIs, temperature & token budgets",
+            "Function calling & structured tool use",
+            "Prompt benchmarking & quality metrics"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Production GenAI Capstone",
+          "subtopics": [
+            "Multi-step prompt automation pipeline",
+            "Guardrails & structured output verification",
+            "Enterprise GenAI solution capstone"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Advanced Prompt Engineering",
+        "Chain-of-Thought Prompting",
+        "System Prompt Design",
+        "Multimodal AI (Vision & Audio)",
+        "Workflow Automation",
+        "LLM API Integration"
+      ],
+      "learning_outcomes": [
+        "Write highly effective, reliable prompts that consistently produce desired outputs",
+        "Build complex prompt chains that automate multi-step research, analysis, and creation tasks",
+        "Utilize multimodal models for visual analysis, image creation, and content generation",
+        "Integrate LLM APIs into software projects with proper parameter tuning and error handling",
+        "Establish AI-augmented workflows that dramatically boost personal and team productivity"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "No coding required for core prompting; basic Python helpful for API integration modules",
+        "Familiarity with using AI tools like ChatGPT, Claude, or Gemini"
+      ],
+      "target_audience": [
+        "Developers, data professionals, and tech enthusiasts wanting to master GenAI",
+        "Product managers, designers, and marketers leveraging AI for accelerated workflows",
+        "Anyone who wants to move beyond basic ChatGPT prompting to professional-grade AI mastery"
+      ],
+      "source_url": "https://ascentaitech.com/courses/generative-ai-and-prompt-engineering-mastery"
+    },
+    {
+      "id": "ai-full-stack-developer",
+      "slug": "ai-full-stack-developer",
+      "name": "AI Full Stack Developer",
+      "category": "Technical",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "Full-Stack",
+        "LLM APIs",
+        "SQL"
+      ],
+      "description": "Build complete, production-ready full-stack AI web applications connecting React, Python APIs, databases, and LLM services. Become an end-to-end AI application developer. Learn to build modern, dynamic user interfaces in React, scalable REST APIs in Python with FastAPI, connect relational databases, and seamlessly integrate state-of-the-art LLM APIs, streaming responses, and vector stores into complete web products.",
+      "short_description": "Build complete, production-ready full-stack AI web applications connecting React, Python APIs, databases, and LLM services.",
+      "course_objectives": [
+        "Architect and build full-stack web applications tailored for AI-powered user experiences",
+        "Develop responsive, modern user interfaces with React, TypeScript, and Tailwind CSS",
+        "Build high-performance asynchronous RESTful APIs using Python and FastAPI",
+        "Integrate LLM APIs with structured JSON output enforcement and streaming response tokens",
+        "Connect relational databases to store user history, sessions, and conversation context",
+        "Deploy containerized full-stack AI applications with proper environment security"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Full-Stack AI Architecture",
+          "subtopics": [
+            "Modern stack: React, FastAPI, DB & LLMs",
+            "Component lifecycle: Client → API → AI → DB",
+            "Dev environment & full-stack setup"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Modern React Frontend",
+          "subtopics": [
+            "Components, JSX, props & reactive state",
+            "Forms, events & user interaction",
+            "Modern UI styling with Tailwind CSS"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "FastAPI Python Backend",
+          "subtopics": [
+            "Routing & Pydantic request validation",
+            "Asynchronous endpoints & error handling",
+            "CORS, security & environment config"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Full-Stack Integration & Streaming",
+          "subtopics": [
+            "Connecting React to FastAPI APIs",
+            "UI state: loading, error & data states",
+            "Real-time token streaming with SSE"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "LLM APIs & Structured Outputs",
+          "subtopics": [
+            "OpenAI & Anthropic API integrations",
+            "Enforcing JSON schemas with Pydantic",
+            "Server-side prompt & context orchestration"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Vector Retrieval & Session Memory",
+          "subtopics": [
+            "Embedding search with ChromaDB/FAISS",
+            "Conversation history & memory state",
+            "Document context injection"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Database & User Authentication",
+          "subtopics": [
+            "Relational database models (PostgreSQL/SQLite)",
+            "Storing user chats, prompts & analytics",
+            "JWT authentication & route protection"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Full-Stack AI SaaS Capstone",
+          "subtopics": [
+            "Full-stack AI application architecture",
+            "End-to-end chat/search/generation UI",
+            "Docker containerization & deployment"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "React & TypeScript",
+        "FastAPI Backend",
+        "Full-Stack Architecture",
+        "LLM API Integration",
+        "Streaming Responses (SSE)",
+        "Database Integration",
+        "Docker Containerization"
+      ],
+      "learning_outcomes": [
+        "Build and launch complete, end-to-end AI web applications from scratch",
+        "Implement real-time token streaming and responsive chatbot interfaces",
+        "Construct robust Python APIs that safely validate inputs and interface with LLMs",
+        "Persist user interactions, chat histories, and analytics in relational databases",
+        "Containerize and prepare full-stack AI applications for cloud deployment"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic knowledge of JavaScript/TypeScript and React",
+        "Familiarity with Python syntax and backend concepts"
+      ],
+      "target_audience": [
+        "Frontend developers wanting to master backend AI APIs and server architecture",
+        "Backend Python engineers wanting to build polished full-stack AI web applications",
+        "Entrepreneurs and indie hackers building AI SaaS products and prototypes"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-full-stack-developer"
+    },
+    {
+      "id": "ai-for-everyone",
+      "slug": "ai-for-everyone",
+      "name": "AI for Everyone",
+      "category": "Non-Technical",
+      "tags": [
+        "AI Literacy",
+        "Non-Technical",
+        "Beginners",
+        "Future of Work",
+        "Everyday AI"
+      ],
+      "description": "A non-technical introduction to Artificial Intelligence, its real-world applications, and its impact on society. Artificial Intelligence is transforming every industry and everyday life. This course is designed for anyone who wants to understand what AI is, how it works, what it can and cannot do, and how to harness its power — without writing a single line of code.",
+      "short_description": "A non-technical introduction to Artificial Intelligence, its real-world applications, and its impact on society.",
+      "course_objectives": [
+        "Understand what Artificial Intelligence actually is — and debunk common myths and misconceptions",
+        "Learn how AI systems learn from data and make predictions, classifications, and recommendations",
+        "Explore Generative AI tools like ChatGPT, Claude, and Gemini for everyday personal and professional use",
+        "Master basic prompting techniques to get better, more accurate results from AI tools",
+        "Discover how AI is being applied across healthcare, finance, education, entertainment, and business",
+        "Understand the ethical considerations, limitations, and future outlook of AI technology"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Demystifying AI",
+          "subtopics": [
+            "Separating AI reality from marketing hype",
+            "Everyday AI: Search, feeds & recommendations",
+            "AI vs. Machine Learning vs. Deep Learning"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "How AI Works",
+          "subtopics": [
+            "Learning patterns from historical data",
+            "Prediction vs. rule-based programming",
+            "The critical role of data quality"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "The Generative AI Era",
+          "subtopics": [
+            "How GenAI generates text, images & code",
+            "Understanding ChatGPT, Claude & Gemini",
+            "Prompts, tokens & context windows explained"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Everyday Productivity Prompting",
+          "subtopics": [
+            "Anatomy of a clear, effective prompt",
+            "Drafting, summarizing & brainstorming",
+            "Common prompt mistakes & how to fix them"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Industry Applications",
+          "subtopics": [
+            "AI in healthcare, finance, retail & education",
+            "Practical workplace automation use cases",
+            "Real-world case studies & successes"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Limitations & AI Safety",
+          "subtopics": [
+            "Hallucinations & fact-checking AI output",
+            "Algorithmic bias & fairness",
+            "Data privacy: what not to share"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "The Future of Work",
+          "subtopics": [
+            "Skills for the AI era & job augmentation",
+            "Human + AI collaboration models",
+            "Roadmap for lifelong AI literacy"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "AI Literacy",
+        "Everyday AI Tool Usage",
+        "Basic Prompting",
+        "AI Impact Assessment",
+        "Critical Evaluation of AI Claims"
+      ],
+      "learning_outcomes": [
+        "Confidently discuss AI concepts, capabilities, and limitations in personal and professional settings",
+        "Effectively use AI tools like ChatGPT to save time, brainstorm ideas, and improve daily productivity",
+        "Critically evaluate AI claims, products, and news without falling for marketing hype",
+        "Identify opportunities to apply AI solutions to problems in your own work or organization",
+        "Understand the ethical, privacy, and societal implications of widespread AI adoption"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "No technical or mathematical background required",
+        "An open mind and curiosity about technology"
+      ],
+      "target_audience": [
+        "Anyone curious about AI who wants to understand the technology shaping our world",
+        "Business professionals, managers, and entrepreneurs wanting to leverage AI in their work",
+        "Students, educators, and lifelong learners seeking foundational AI literacy",
+        "Career switchers exploring opportunities in the growing AI ecosystem"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-for-everyone"
+    },
+    {
+      "id": "ai-ethics",
+      "slug": "ai-ethics",
+      "name": "AI Ethics",
+      "category": "Non-Technical",
+      "tags": [
+        "AI Ethics",
+        "Governance",
+        "Fairness",
+        "Data Privacy",
+        "Responsible AI",
+        "Regulation"
+      ],
+      "description": "Explore the ethical, societal, and regulatory dimensions of artificial intelligence, algorithmic bias, privacy, and governance. As artificial intelligence becomes ubiquitous, ethical oversight is essential. Explore the moral and social implications of automated decision-making: from identifying bias and protecting data privacy to addressing generative AI risks, copyright, transparency, and organizational AI governance.",
+      "short_description": "Explore the ethical, societal, and regulatory dimensions of artificial intelligence, algorithmic bias, privacy, and governance.",
+      "course_objectives": [
+        "Understand the core principles of AI ethics: fairness, accountability, transparency, and privacy",
+        "Identify the sources and societal impacts of algorithmic and dataset bias in automated systems",
+        "Navigate data protection ethics, consent, surveillance issues, and modern privacy regulations",
+        "Evaluate generative AI risks including hallucinations, deepfakes, misinformation, and copyright",
+        "Design organizational governance frameworks and impact assessments for responsible AI adoption",
+        "Implement human-in-the-loop oversight to ensure automated systems remain safe and trustworthy"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Ethics & Societal Impact",
+          "subtopics": [
+            "The imperative for responsible AI",
+            "Societal impacts: automation & labor",
+            "Case studies of algorithmic failures"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Core Ethical Principles",
+          "subtopics": [
+            "Fairness & non-discrimination",
+            "Transparency & explainable AI",
+            "Accountability & algorithmic responsibility"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Bias Detection & Mitigation",
+          "subtopics": [
+            "Sources of dataset & algorithmic bias",
+            "High-stakes impacts: hiring & lending",
+            "Auditing tools & mitigation strategies"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Privacy, Data & Consent",
+          "subtopics": [
+            "Data collection, surveillance & consent",
+            "Minimization & differential privacy",
+            "Regulatory landscape: GDPR, CCPA & EU AI Act"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Generative AI Risks",
+          "subtopics": [
+            "Deepfakes, misinformation & disinformation",
+            "Copyright & training data provenance",
+            "Content watermarking & safety filters"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Governance & Human Oversight",
+          "subtopics": [
+            "Corporate AI policies & review boards",
+            "AI risk assessment frameworks",
+            "Human-in-the-loop oversight systems"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Ethical Risk Assessment",
+        "Bias Detection & Mitigation",
+        "AI Governance Frameworks",
+        "Data Privacy Principles",
+        "Algorithmic Transparency",
+        "Responsible AI Implementation"
+      ],
+      "learning_outcomes": [
+        "Conduct thorough ethical risk assessments for proposed AI applications",
+        "Identify and remediate potential bias in datasets and algorithmic workflows",
+        "Formulate actionable organizational AI policies that balance innovation with responsibility",
+        "Ensure compliance with emerging international data privacy and AI safety standards",
+        "Advocate for human agency and transparent accountability in automated decision systems"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "No technical prerequisites required",
+        "Interest in technology ethics, policy, and responsible innovation"
+      ],
+      "target_audience": [
+        "Business leaders, product managers, and executives deploying AI in their organizations",
+        "Policy makers, legal professionals, and ethics officers overseeing compliance",
+        "Developers, data scientists, and educators committed to responsible AI practices"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-ethics"
+    },
+    {
+      "id": "ai-for-business-and-management",
+      "slug": "ai-for-business-and-management",
+      "name": "AI for Business and Management",
+      "category": "Non-Technical",
+      "tags": [
+        "Business AI",
+        "Strategy",
+        "Management",
+        "ROI Analysis",
+        "Workflow Automation",
+        "Leadership"
+      ],
+      "description": "Strategic AI adoption, business use cases, ROI evaluation, workflow automation, and organizational leadership for managers and executives. Transform AI from a buzzword into a sustainable competitive advantage. Learn how business leaders, managers, and executives identify high-value AI opportunities, calculate ROI, design automated workflows, select tools, and guide organizational adoption effectively.",
+      "short_description": "Strategic AI adoption, business use cases, ROI evaluation, workflow automation, and organizational leadership for managers and executives.",
+      "course_objectives": [
+        "Demystify modern AI capabilities, limitations, and realistic business use cases",
+        "Identify high-impact AI opportunities across marketing, sales, support, HR, and operations",
+        "Leverage generative AI for executive productivity: summarization, analysis, and strategic communication",
+        "Design seamless AI-assisted workflows with appropriate human-in-the-loop validation",
+        "Evaluate build vs. buy AI solutions and calculate Total Cost of Ownership (TCO) and ROI",
+        "Lead organizational change management, team upskilling, and responsible corporate AI governance"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "AI Strategy for Leaders",
+          "subtopics": [
+            "AI, ML & GenAI demystified for executives",
+            "Assessing organizational AI readiness",
+            "Separating business value from vendor hype"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "High-Impact Business Use Cases",
+          "subtopics": [
+            "Marketing & sales: targeting & copywriting",
+            "Support: automated triage & chatbots",
+            "Operations & HR: process efficiency & screening"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Workplace GenAI Productivity",
+          "subtopics": [
+            "Executive prompting: summaries & research",
+            "Standardizing company prompt templates",
+            "Measuring time saved & productivity gains"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Designing AI Workflows",
+          "subtopics": [
+            "Identifying high-ROI automation opportunities",
+            "Human-in-the-loop validation design",
+            "Quality control & validation protocols"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "ROI & Vendor Evaluation",
+          "subtopics": [
+            "Build vs. buy vs. fine-tune framework",
+            "Total Cost of Ownership (TCO) & ROI models",
+            "Vendor due diligence, SLAs & security"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Driving AI Adoption",
+          "subtopics": [
+            "Change management & workforce upskilling",
+            "Corporate AI safety & usage guidelines",
+            "Building a strategic AI roadmap"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "AI Business Strategy",
+        "Workflow Automation Design",
+        "Executive Prompting",
+        "ROI & Cost Analysis",
+        "Vendor Evaluation",
+        "AI Change Management"
+      ],
+      "learning_outcomes": [
+        "Construct an actionable AI strategy roadmap tailored to your company's business goals",
+        "Automate key operational workflows to achieve measurable cost savings and throughput gains",
+        "Evaluate third-party AI software vendors with structured due diligence frameworks",
+        "Drive AI adoption across teams with clear guidelines, prompt libraries, and safety policies",
+        "Communicate AI business cases convincingly to boards, stakeholders, and team members"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "No coding required",
+        "Experience in business operations, management, or project leadership"
+      ],
+      "target_audience": [
+        "Business executives, directors, and department heads driving operational efficiency",
+        "Product and project managers incorporating AI into products and internal processes",
+        "Entrepreneurs, consultants, and business analysts seeking AI strategic leadership skills"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-for-business-and-management"
+    },
+    {
+      "id": "ai-for-data-reporting",
+      "slug": "ai-for-data-reporting",
+      "name": "AI for Data Reporting",
+      "category": "Non-Technical",
+      "tags": [
+        "Data Reporting",
+        "Business Intelligence",
+        "Spreadsheets",
+        "Visualizations",
+        "KPIs",
+        "Executive Summaries"
+      ],
+      "description": "Learn to use conversational AI tools to analyze spreadsheets, extract actionable insights, create visual dashboards, and draft executive reports. Turn raw spreadsheets into executive-ready reports in minutes using AI. Master practical, non-technical workflows to clean structured data, generate narrative insights, select optimal charts, and automate recurring reporting tasks using conversational AI tools.",
+      "short_description": "Learn to use conversational AI tools to analyze spreadsheets, extract actionable insights, create visual dashboards, and draft executive reports.",
+      "course_objectives": [
+        "Structure and sanitize spreadsheet datasets for optimal AI comprehension and analysis",
+        "Use conversational AI to perform exploratory data analysis, calculate summary metrics, and spot trends",
+        "Formulate precise natural-language prompts to interrogate complex business datasets",
+        "Select the right chart types (bar, line, scatter, heatmaps) to visualize insights accurately",
+        "Translate raw data findings into polished, executive narrative summaries and slide-ready commentary",
+        "Audit and verify AI calculations to prevent hallucinated insights and maintain data accuracy"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Data Reporting Fundamentals",
+          "subtopics": [
+            "Data vs. Information vs. Actionable Insights",
+            "Defining core KPIs & business metrics",
+            "Report formats: summaries, dashboards & tables"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Data Structuring for AI",
+          "subtopics": [
+            "Preparing CSV and Excel files for AI analysis",
+            "Data cleaning, missing values & formatting",
+            "Privacy sanitization & data hygiene"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "AI-Powered Data Analysis",
+          "subtopics": [
+            "Conversational data interrogation",
+            "Automated summary statistics & trend detection",
+            "Spotting anomalies, outliers & correlations"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Visual Storytelling & Charts",
+          "subtopics": [
+            "Matching business questions to chart types",
+            "Visual hierarchy & dashboard layouts",
+            "AI generation of chart code & visuals"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Automated Report Generation",
+          "subtopics": [
+            "Drafting executive narrative summaries",
+            "Recurring weekly & monthly reporting templates",
+            "Multi-format export (Markdown, PDF, slides)"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Data Audit & Capstone",
+          "subtopics": [
+            "Cross-checking AI numbers against source data",
+            "Preventing hallucinated insights & false trends",
+            "Capstone: AI-assisted executive report"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "AI-Assisted Data Analysis",
+        "Spreadsheet Prompting",
+        "Visual Chart Selection",
+        "Narrative Insight Generation",
+        "Automated Report Drafting",
+        "Data Quality Verification"
+      ],
+      "learning_outcomes": [
+        "Analyze complex business datasets quickly using conversational AI tools",
+        "Generate concise, executive-ready narrative summaries from tabular data",
+        "Create clear, accurate data visualizations that highlight key business takeaways",
+        "Build automated reporting templates that save hours on recurring reports",
+        "Confidently audit and verify AI-generated insights for accuracy and compliance"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic familiarity with spreadsheets (Excel or Google Sheets)",
+        "No programming or statistics background required"
+      ],
+      "target_audience": [
+        "Business, operations, and marketing analysts creating regular performance reports",
+        "Managers and team leads who need fast insights from spreadsheet data without waiting on BI teams",
+        "Non-technical professionals who want to 10x their data reporting speed and insight quality"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-for-data-reporting"
+    },
+    {
+      "id": "ai-security-cyber-defense",
+      "slug": "ai-security-cyber-defense",
+      "name": "AI Security & Cyber Defense",
+      "category": "Technical",
+      "tags": [
+        "Cybersecurity",
+        "SOC",
+        "Wazuh SIEM",
+        "MITRE ATT&CK",
+        "Wireshark",
+        "EDR/XDR",
+        "AI Defense"
+      ],
+      "description": "Master cyber defense fundamentals, network and endpoint telemetry, SIEM monitoring with Wazuh, and AI-assisted defensive workflows. The AI Security & Cyber Defense programme is engineered to take learners from foundational cyber defense to data-driven threat analysis and AI-assisted security operations. Master network protocols, Linux security operations, threat intelligence mapping with MITRE ATT&CK, SIEM pipelines, and modern endpoint detection.",
+      "short_description": "Master cyber defense fundamentals, network and endpoint telemetry, SIEM monitoring with Wazuh, and AI-assisted defensive workflows.",
+      "course_objectives": [
+        "Understand core cyber defense architectures, governance principles, and the CIA Triad",
+        "Capture and dissect network packet flows with Wireshark to isolate protocol anomalies",
+        "Operate Linux command-line tools for permission auditing, process inspection, and host hardening",
+        "Automate security data parsing, regex extraction, and indicator analysis with Python",
+        "Correlate multi-source logs, isolate brute-force attacks, and build rules in Wazuh SIEM",
+        "Deploy ML models and LLM APIs for automated alert triage, incident summarisation, and reporting"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Introduction to Cybersecurity",
+          "subtopics": [
+            "Security goals, governance principles & CIA Triad",
+            "Threats, vulnerabilities, risk assessment & attack taxonomies",
+            "Malware and ransomware awareness & ethical practices",
+            "Cybersecurity domains and entry-level operational roles"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Computer Networking Fundamentals",
+          "subtopics": [
+            "Network architecture: OSI & TCP/IP reference models",
+            "IPv4/IPv6 addressing, subnetting & MAC layer basics",
+            "Core protocols: DNS, DHCP, ARP, TCP/UDP & HTTP/HTTPS",
+            "Routing, switching, firewalls, VPNs, NAT & IDS/IPS"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Linux & Security Operations Fundamentals",
+          "subtopics": [
+            "Linux filesystem hierarchy & command-line proficiency",
+            "User, group & file permission management auditing",
+            "Process lifecycles, background services & live monitoring",
+            "Linux host hardening & command-line investigation"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Python Programming for Cybersecurity",
+          "subtopics": [
+            "Data types, control flow, functions & data structures",
+            "File handling, exception management & regex patterns",
+            "JSON handling and security REST API integration",
+            "Automated security log parsing & indicator extraction"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Network Security & Traffic Analysis",
+          "subtopics": [
+            "Defensive network architecture & packet encapsulation",
+            "Deep protocol analysis & TCP three-way handshake",
+            "DNS query anomalies & HTTP vs HTTPS inspection",
+            "Identifying suspicious traffic patterns & IDS/IPS concepts"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "Cyber Threat Intelligence & Threat Analysis",
+          "subtopics": [
+            "Indicators of Compromise (IoCs) & cryptographic hashes",
+            "Threat actor lifecycles & adversary TTPs",
+            "Threat intelligence feeds & source validation",
+            "Behavioural mapping using the MITRE ATT&CK matrix"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Security Log Monitoring & SIEM",
+          "subtopics": [
+            "Telemetry sources: Windows, Linux, firewall & web logs",
+            "Authentication auditing & success/failure event correlation",
+            "Log collection pipelines & real-time Wazuh SIEM monitoring",
+            "Investigating brute-force attacks & privilege escalation"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Endpoint Security & Threat Protection",
+          "subtopics": [
+            "Endpoint architecture across Windows & Linux workstations",
+            "Antivirus engines, Endpoint Detection & Response (EDR) & XDR",
+            "Process trees, file modifications & registry key monitoring",
+            "Malware containment, threat hunting & Wazuh endpoint agents"
+          ]
+        },
+        {
+          "module_number": 9,
+          "module_name": "Introduction to AI & Machine Learning in Security",
+          "subtopics": [
+            "Supervised vs unsupervised learning in cyber defense",
+            "Core algorithms for classification, regression & clustering",
+            "Security datasets, feature representation & evaluation metrics",
+            "AI-driven anomaly detection & defensive cybersecurity use cases"
+          ]
+        },
+        {
+          "module_number": 10,
+          "module_name": "AI-Powered Cyber Threat Identification",
+          "subtopics": [
+            "Phishing email classification & malicious URL detection",
+            "Text/lexical preprocessing & security feature extraction",
+            "Multi-class threat classification & statistical anomalies",
+            "Event triage, prediction confidence scoring & model bounds"
+          ]
+        },
+        {
+          "module_number": 11,
+          "module_name": "AI Security & Defensive Automation",
+          "subtopics": [
+            "AI application risk surfaces & sensitive data leakage prevention",
+            "Prompt injection awareness & deterministic output validation",
+            "Security Orchestration, Automation, and Response (SOAR)",
+            "AI-assisted alert triage & incident summarisation with LLMs"
+          ]
+        },
+        {
+          "module_number": 12,
+          "module_name": "Cyber Defense Capstone Project",
+          "subtopics": [
+            "Threat scenario definition, problem formulation & operational scope",
+            "Dataset curation, feature engineering & baseline analysis",
+            "AI Cyber Defense & Security Monitoring Assistant implementation",
+            "Interactive dashboard, MITRE ATT&CK mapping & incident reporting"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Cyber Defense Foundations",
+        "Network Traffic Analysis (Wireshark)",
+        "Linux Host Hardening",
+        "Python for Cybersecurity",
+        "Threat Intelligence (IoCs & TTPs)",
+        "MITRE ATT&CK Mapping",
+        "Wazuh SIEM Monitoring",
+        "Endpoint Security (EDR/XDR)",
+        "Machine Learning Threat Triage",
+        "Defensive SOAR Automation"
+      ],
+      "learning_outcomes": [
+        "Design, configure, and monitor centralized security event telemetry across network and endpoint environments",
+        "Map real-world adversary behaviors to MITRE ATT&CK techniques and author structured threat intelligence briefs",
+        "Engineer end-to-end AI-assisted security prototypes that ingest logs, classify threats, and summarize incidents for SOC analysts",
+        "Qualify for entry-to-intermediate industry roles including SOC Analyst, Cybersecurity Analyst, and Security Operations Associate"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic computer literacy and foundational programming familiarity",
+        "Familiarity with command-line terminal interfaces is beneficial but not required"
+      ],
+      "target_audience": [
+        "B.Sc., M.Sc., BCA, and MCA students in Computer Science, IT, AI/ML, and Data Science",
+        "Aspiring cybersecurity analysts, SOC operators, and security automation associates",
+        "IT professionals and systems administrators transitioning into cyber defense",
+        "Developers seeking comprehensive defensive security and telemetry analysis skills"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-security-cyber-defense"
+    },
+    {
+      "id": "ai-powered-threat-detection",
+      "slug": "ai-powered-threat-detection",
+      "name": "AI-Powered Threat Detection",
+      "category": "Technical",
+      "tags": [
+        "Machine Learning",
+        "Threat Detection",
+        "Scikit-learn",
+        "Streamlit",
+        "NumPy",
+        "Pandas",
+        "SOC Analytics"
+      ],
+      "description": "Prepare and engineer high-signal security datasets, train supervised and unsupervised ML threat-detection models, and deploy interactive SOC dashboards. The AI-Powered Threat Detection programme equips security practitioners and data professionals to combat modern cyber threats with machine learning. Master the entire data engineering and modeling lifecycle: from raw log parsing and high-dimensional feature engineering to deploying real-time Streamlit threat dashboards.",
+      "short_description": "Prepare and engineer high-signal security datasets, train supervised and unsupervised ML threat-detection models, and deploy interactive SOC dashboards.",
+      "course_objectives": [
+        "Extract, clean, and normalize multi-format security logs into structured analytics schemas",
+        "Perform exploratory data analysis and feature engineering on benchmark cybersecurity datasets",
+        "Train and benchmark supervised models (Decision Trees, Random Forest, Logistic Regression) for cyber threat detection",
+        "Implement unsupervised anomaly detection models (Isolation Forest, K-Means) to catch zero-day and stealth threats",
+        "Classify phishing emails, lexical URL patterns, and network communication flow anomalies",
+        "Build and deploy operational SOC monitoring dashboards with real-time ML inference using Streamlit"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Threat Detection & Security Analytics Fundamentals",
+          "subtopics": [
+            "End-to-end threat detection lifecycle & modern threat categories",
+            "Telemetry indicators & benchmark cybersecurity datasets",
+            "Detection vs prevention paradigms across enterprise environments",
+            "Signature, rule-based, behavioural & AI-driven detection trade-offs"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Python for Security Analytics",
+          "subtopics": [
+            "Data pipelines for structured/unstructured files (CSV, JSON, raw logs)",
+            "High-precision regular expressions & multi-format log parsing",
+            "Data filtering, normalisation & schema transformation",
+            "Threat-feed API retrieval & automated enrichment workflows"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "Cybersecurity Data Analytics & Feature Engineering",
+          "subtopics": [
+            "High-performance numerical & tabular manipulation with NumPy and Pandas",
+            "Data collection, deduplication, missing-value imputation & noise filtering",
+            "Exploratory Data Analysis (EDA) & statistical threat visualisation",
+            "Domain-specific feature selection & categorical encoding"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "Machine Learning for Threat Detection",
+          "subtopics": [
+            "Supervised classification vs unsupervised clustering workflows",
+            "Decision Trees, Random Forests & Logistic Regression models",
+            "Unsupervised anomaly models: K-Means & Isolation Forest",
+            "Train/test splits, cross-validation, precision, recall, F1 & confusion matrices"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "AI-Powered Phishing & URL Detection",
+          "subtopics": [
+            "Phishing anatomy: header/sender spoofing & domain reputation analysis",
+            "Lexical URL structures, entropy, obfuscation & redirect patterns",
+            "Domain feature extraction & NLP text preprocessing (TF-IDF)",
+            "Classification inference, prediction confidence & evasion limits"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "AI Network Intrusion Detection & Anomaly Analysis",
+          "subtopics": [
+            "Network traffic flow features (packet rates, byte ratios, flags)",
+            "Baselining normal network behaviour vs anomalous communication flows",
+            "Multi-class intrusion classification & unsupervised anomaly detection",
+            "Network Behaviour Anomaly Detection (NBAD) & AI-enhanced IDS/IPS"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "Intelligent Log Analysis & Event Detection",
+          "subtopics": [
+            "Deep inspection of Windows/Linux security logs & authentication telemetry",
+            "Detecting credential stuffing, failed-login bursts & brute-force patterns",
+            "Suspicious event classification, multi-event correlation & time-series anomalies",
+            "Severity calibration, composite threat scoring & SIEM analytics"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "AI Security Analytics & Monitoring Dashboard",
+          "subtopics": [
+            "Real-time security monitoring architecture & ML inference workflows",
+            "Executive & analyst dashboard UX design & data visualisations",
+            "Threat prioritisation queues, severity badges & live alert generation",
+            "Interactive Streamlit dashboard capstone build & deployment"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Security Data Engineering",
+        "NumPy & Pandas Analytics",
+        "Exploratory Data Analysis (EDA)",
+        "Supervised Threat Classification",
+        "Unsupervised Anomaly Detection",
+        "Isolation Forest & K-Means",
+        "Phishing & Malicious URL Classification",
+        "Network Behaviour Anomaly Detection (NBAD)",
+        "Interactive Streamlit Dashboards",
+        "Model Evaluation & Confusion Matrices"
+      ],
+      "learning_outcomes": [
+        "Transform unstructured enterprise log telemetry into clean, high-signal tabular datasets for machine learning",
+        "Train, evaluate, and tune high-precision threat classification and anomaly detection models",
+        "Deploy live interactive Streamlit dashboards capable of visualizing threats and serving real-time model inferences",
+        "Qualify for industry roles such as Junior Threat Detection Analyst, Cybersecurity Data Analyst, and Security Analytics Associate"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Basic Python programming knowledge (variables, loops, functions, lists/dictionaries)",
+        "Familiarity with basic mathematical or statistical concepts"
+      ],
+      "target_audience": [
+        "Aspiring threat detection engineers, security data analysts, and ML engineers specializing in cybersecurity",
+        "SOC analysts and incident responders looking to automate detection pipelines with machine learning",
+        "Data science and computer science graduates aiming for specialized security analytics careers"
+      ],
+      "source_url": "https://ascentaitech.com/courses/ai-powered-threat-detection"
+    },
+    {
+      "id": "generative-ai-agentic-ai-security",
+      "slug": "generative-ai-agentic-ai-security",
+      "name": "Generative AI & Agentic AI Security",
+      "category": "Technical",
+      "tags": [
+        "Generative AI",
+        "AI Agents",
+        "OWASP LLM",
+        "AI Red Teaming",
+        "RAG Security",
+        "LangChain",
+        "AI Guardrails"
+      ],
+      "description": "Architect secure LLM, RAG, and autonomous agent systems, defend against the OWASP Top 10 for LLMs, and conduct AI red teaming. The Generative AI & Agentic AI Security programme trains engineers to architect, harden, and evaluate LLM-powered applications and autonomous AI agents. Learn foundation model mechanics, RAG security, OWASP LLM vulnerabilities, granular agent tool permissioning, and adversarial red-teaming methodologies.",
+      "short_description": "Architect secure LLM, RAG, and autonomous agent systems, defend against the OWASP Top 10 for LLMs, and conduct AI red teaming.",
+      "course_objectives": [
+        "Master LLM internals, tokenization, context windows, and foundational reasoning limitations",
+        "Implement robust system prompt isolation, instruction hierarchies, and structured output schemas",
+        "Design secure RAG architectures with tenant isolation, document-level RBAC, and vector database protections",
+        "Identify and defend against the OWASP Top 10 for LLMs: prompt injection, insecure output handling, and data disclosure",
+        "Architect autonomous AI agents using ReAct/Plan-and-Execute loops with granular tool sandboxing and human-in-the-loop controls",
+        "Perform automated and manual AI red teaming, jailbreak stress-testing, RAG poisoning audits, and vulnerability reporting"
+      ],
+      "modules": [
+        {
+          "module_number": 1,
+          "module_name": "Generative AI & LLM Fundamentals",
+          "subtopics": [
+            "Evolution from traditional AI/ML/DL to foundation models",
+            "Large Language Model internals: tokens, context windows & inference",
+            "Operational capabilities, reasoning boundaries & architectural limitations",
+            "Hallucination modes, alignment safety & responsible AI governance"
+          ]
+        },
+        {
+          "module_number": 2,
+          "module_name": "Prompt Engineering & LLM Application Development",
+          "subtopics": [
+            "Systematic prompt engineering & context window structuring",
+            "System vs user prompt separation & instruction hierarchy enforcement",
+            "Few-shot prompting, chain-of-thought & structured JSON schemas",
+            "REST API integration, session management & schema response validation"
+          ]
+        },
+        {
+          "module_number": 3,
+          "module_name": "RAG & Secure AI Application Architecture",
+          "subtopics": [
+            "Retrieval-Augmented Generation (RAG) & document ingestion pipelines",
+            "Semantic chunking strategies, dense embeddings & vector indexing",
+            "Similarity search, re-ranking & knowledge base grounding",
+            "Document-level access controls, tenant isolation & sensitive data protection"
+          ]
+        },
+        {
+          "module_number": 4,
+          "module_name": "LLM Security & OWASP for AI Applications",
+          "subtopics": [
+            "AI threat modelling & the OWASP Top 10 for LLM Applications",
+            "Direct & indirect prompt injection vectors & adversarial jailbreaks",
+            "Sensitive information disclosure, PII leakage & context extraction",
+            "Insecure output handling, excessive agency & multi-layer guardrails"
+          ]
+        },
+        {
+          "module_number": 5,
+          "module_name": "Agentic AI & AI Agent Architecture",
+          "subtopics": [
+            "Autonomous agent architectures & control loops (ReAct / Plan-and-Execute)",
+            "Reasoning, multi-step planning & dynamic tool/function calling",
+            "External API bindings, short/long-term memory & task orchestration",
+            "Multi-agent collaboration patterns & human-in-the-loop checkpoints"
+          ]
+        },
+        {
+          "module_number": 6,
+          "module_name": "AI Agent Security & Tool Permissions",
+          "subtopics": [
+            "Granular tool permission management & mitigating excessive agency",
+            "Preventing insecure code/command execution & protecting API secrets",
+            "Agent identity, delegated authentication & role-based access control (RBAC)",
+            "Least-privilege tool design, memory isolation & audit logging"
+          ]
+        },
+        {
+          "module_number": 7,
+          "module_name": "AI Red Teaming & Security Testing",
+          "subtopics": [
+            "Structured AI threat modelling & adversarial assessment methodologies",
+            "Automated and manual prompt injection & jailbreak stress-testing",
+            "RAG poisoning, cross-tenant leakage & vector retrieval manipulation",
+            "Unsafe output injection, tool abuse scenarios & vulnerability reporting"
+          ]
+        },
+        {
+          "module_number": 8,
+          "module_name": "Secure AI Development, Deployment & Capstone",
+          "subtopics": [
+            "Secure-by-design AI architecture & deterministic runtime guardrails",
+            "End-to-end input/output sanitisation, PII redaction & secrets management",
+            "API gateway security, rate limiting, authentication & access control",
+            "AI telemetry logging, anomaly monitoring & capstone presentation"
+          ]
+        }
+      ],
+      "skills_covered": [
+        "Foundation Model Internals",
+        "System Prompt Hierarchy",
+        "RAG Architecture Security",
+        "Vector Database Access Controls",
+        "OWASP Top 10 for LLMs Defense",
+        "Prompt Injection & Jailbreak Mitigation",
+        "Autonomous Agent Architecture (ReAct)",
+        "Granular Tool Permissioning & RBAC",
+        "Adversarial AI Red Teaming",
+        "Runtime Guardrails & Output Sanitisation"
+      ],
+      "learning_outcomes": [
+        "Architect and deploy enterprise-grade LLM and RAG systems with rigorous data isolation and RBAC guardrails",
+        "Harden autonomous AI agents with least-privilege tool permissions, memory isolation, and human approval checkpoints",
+        "Execute comprehensive adversarial red-teaming assessments against AI apps and author remediation reports",
+        "Qualify for high-demand specialized roles including AI Security Engineer, LLM Application Security Associate, and AI Red Teamer"
+      ],
+      "eligibility": "Not specified on the official website",
+      "prerequisites": [
+        "Foundational programming experience in Python",
+        "Basic familiarity with Machine Learning, LLMs, or REST API concepts"
+      ],
+      "target_audience": [
+        "AI/ML engineers, software developers, and cloud architects deploying Generative AI and agentic applications",
+        "Security engineers, penetration testers, and red teamers specializing in AI systems and LLM vulnerability assessment",
+        "Technical leads and engineering managers establishing AI governance, safety guardrails, and compliance standards"
+      ],
+      "source_url": "https://ascentaitech.com/courses/generative-ai-agentic-ai-security"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why Ascent AI?",
+      "answer": "Ascent AI combines industry-crafted pathways, hands-on cloud labs, real-world capstone projects, and continuous curriculum updates for frontier AI technologies (GenAI, LLMs, LangChain, RAG, and AI Agents). We focus 100% on practical application so you build real portfolios and job-ready skills rather than just passive theory."
+    },
+    {
+      "question": "Do I need prior programming or AI experience to join your courses?",
+      "answer": "No. Many of our courses are designed for beginners and gradually build your knowledge from the fundamentals. Each course clearly outlines its prerequisites, so you can choose a learning path that matches your current skill level."
+    },
+    {
+      "question": "Are the courses practical or mainly theory-based?",
+      "answer": "Our courses focus on practical, hands-on learning. You will work with real tools, coding exercises, guided activities, and projects wherever applicable, helping you understand how concepts are used in real-world scenarios."
+    },
+    {
+      "question": "Which course should I choose if I am a beginner?",
+      "answer": "It depends on your learning goal. If you are new to programming, Python Programming is a strong starting point. If you want to understand AI broadly, AI for Everyone is suitable for beginners. For an AI engineering career path, you can progress through Python, Machine Learning & Deep Learning, Generative AI, LangChain & RAG, and AI Engineering."
+    },
+    {
+      "question": "Will I receive a certificate after completing a course?",
+      "answer": "Course completion and certification details depend on the specific program. The applicable certificate information will be provided as part of the course details or during the enrollment process."
+    },
+    {
+      "question": "How can I enquire about a course or get help choosing the right one?",
+      "answer": "You can use the Enquire About This Course form available on our course pages or contact us through the website. Share the course you are interested in and your learning goals, and our team will get back to you with the relevant information."
+    }
+  ],
+  "source_metadata": {
+    "official_website": "https://ascentaitech.com/",
+    "sitemap_xml_status": "404 Not Found",
+    "robots_txt_status": "200 OK",
+    "inaccessible_or_broken_links": [
+      "https://ascentaitech.com/privacy-policy (no-op in SPA; HTTP 404 on direct GET)",
+      "https://ascentaitech.com/terms (no-op in SPA; HTTP 404 on direct GET)"
+    ],
+    "spa_routing_note": "Site uses client-side SPA routing; sub-routes load via SPA navigation from https://ascentaitech.com/, while direct HTTP GET to sub-routes returns 404.",
+    "fees_excluded": true
+  }
+}

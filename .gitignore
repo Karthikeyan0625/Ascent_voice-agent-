@@ -1,0 +1,55 @@
+# Environment files (never commit real API keys)
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Credentials, API tokens, Firebase & private config files (never commit!)
+backend/credentials/
+credentials/
+.secrets/
+*service-account*.json
+*-credentials*.json
+*gcp-key*.json
+*firebase*.json
+firebase-*.json
+google-services.json
+GoogleService-Info.plist
+*token*.json
+backend/*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret*
+secrets.*
+config.local.*
+
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build, dependencies & logs
+node_modules/
+dist/
+build/
+logs/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

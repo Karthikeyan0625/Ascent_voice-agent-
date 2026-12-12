@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ascent AI Technologies — Virtual Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Drawer Backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Assistant Controls">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-logo">
+            <img
+              src="/assets/ascent-ai-logo.jpg"
+              alt="Ascent AI Technologies logo"
+              class="brand-logo-img"
+            />
+          </div>
+          <div>
+            <h1 class="brand-name">Ascent AI</h1>
+            <p class="brand-sub">Technologies</p>
+          </div>
+        </div>
+        <button
+          id="closeSidebarBtn"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Close sidebar"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-content">
+        <button id="newChatBtn" class="new-chat-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+          <span>New Conversation</span>
+        </button>
+
+        <!-- Language Preference -->
+        <section class="panel-card" aria-labelledby="langHeading">
+          <div class="panel-title-row">
+            <h2 id="langHeading" class="panel-title">Language / மொழி</h2>
+          </div>
+          <div class="lang-segmented" role="group" aria-label="Conversation language">
+            <button type="button" class="lang-btn is-active" data-lang="auto">Auto</button>
+            <button type="button" class="lang-btn" data-lang="en">English</button>
+            <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+          </div>
+          <p id="langHint" class="panel-hint">
+            Auto-detects English, Tamil, or mixed speech in text and voice.
+          </p>
+        </section>
+
+        <!-- Voice Settings -->
+        <section class="panel-card" aria-labelledby="voiceHeading">
+          <div class="panel-title-row">
+            <h2 id="voiceHeading" class="panel-title">Voice Controls</h2>
+            <span id="voiceSupportBadge" class="mini-badge">Checking…</span>
+          </div>
+
+          <label class="toggle-row" for="autoSpeakToggle">
+            <span>Auto-speak replies</span>
+            <input id="autoSpeakToggle" type="checkbox" checked />
+            <span class="toggle-track" aria-hidden="true"></span>
+          </label>
+
+          <div class="range-row">
+            <div class="range-label-row">
+              <label for="speechRateRange">Speech speed</label>
+              <span id="speechRateValue">1.0x</span>
+            </div>
+            <input
+              id="speechRateRange"
+              type="range"
+              min="0.8"
+              max="1.3"
+              step="0.05"
+              value="1.0"
+            />
+          </div>
+          <p id="tamilVoiceStatus" class="panel-hint">
+            Checking available Tamil speech voices…
+          </p>
+        </section>
+
+        <!-- Courses Catalog Button -->
+        <section class="panel-card" aria-labelledby="coursesHeading">
+          <div class="panel-title-row">
+            <h2 id="coursesHeading" class="panel-title">Ascent AI Courses</h2>
+            <span id="courseCountBadge" class="mini-badge">0</span>
+          </div>
+          <p class="panel-hint">
+            View official Ascent AI Technologies programs configured on the server.
+          </p>
+          <button id="openCoursesBtn" class="secondary-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>View Course Catalog</span>
+          </button>
+        </section>
+      </div>
+
+      <div class="sidebar-footer">
+        <div id="backendStatusCard" class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="backendStatusText">Connecting to backend…</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div class="header-left">
+          <button
+            id="openSidebarBtn"
+            class="icon-btn mobile-only"
+            type="button"
+            aria-label="Open menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12h18M3 6h18M3 18h18" />
+            </svg>
+          </button>
+          <div class="header-brand">
+            <img
+              src="/assets/ascent-ai-logo.jpg"
+              alt="Ascent AI Technologies logo"
+              class="header-brand-logo"
+            />
+            <div class="header-title-group">
+              <h2 class="header-title">Ascent AI Technologies</h2>
+              <p class="header-subtitle">Virtual Assistant · English &amp; தமிழ்</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button
+            id="stopConversationBtn"
+            class="stop-convo-btn hidden"
+            type="button"
+            aria-label="Stop hands-free voice conversation"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="6" width="12" height="12" rx="2" />
+            </svg>
+            <span>Stop Conversation</span>
+          </button>
+          <button
+            id="stopSpeakingBtn"
+            class="stop-speak-btn hidden"
+            type="button"
+            aria-label="Stop voice output"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="6" width="12" height="12" rx="2" />
+            </svg>
+            <span>Stop Audio</span>
+          </button>
+          <span id="activeLangPill" class="lang-pill">Auto (EN / தமிழ்)</span>
+        </div>
+      </header>
+
+      <!-- Messages Feed -->
+      <section id="chatMessages" class="chat-messages" aria-live="polite">
+        <div id="welcomeCard" class="welcome-card">
+          <div class="welcome-brand">
+            <img
+              src="/assets/ascent-ai-logo.jpg"
+              alt="Ascent AI Technologies logo"
+              class="welcome-brand-logo"
+            />
+            <span class="welcome-badge">Ascent AI Technologies</span>
+          </div>
+          <h3 class="welcome-title">
+            Hello! How can I assist you today?
+            <span class="tamil-sub">வணக்கம்! இன்று நான் உங்களுக்கு எவ்வாறு உதவ முடியும்?</span>
+          </h3>
+          <p class="welcome-desc">
+            Ask questions by typing or using your microphone in English or Tamil. Official course
+            answers come strictly from Ascent AI Technologies’ verified backend knowledge base.
+          </p>
+
+          <div class="starter-grid" aria-label="Suggested prompts">
+            <button
+              type="button"
+              class="starter-chip"
+              data-prompt="What courses are currently listed for Ascent AI Technologies?"
+            >
+              <span class="chip-title">Course Information</span>
+              <span class="chip-text">What courses are currently listed for Ascent AI Technologies?</span>
+            </button>
+            <button
+              type="button"
+              class="starter-chip"
+              data-prompt="வணக்கம்! Ascent AI Technologies பற்றி தமிழில் சொல்லுங்கள்."
+            >
+              <span class="chip-title">தமிழில் உரையாட</span>
+              <span class="chip-text">வணக்கம்! Ascent AI Technologies பற்றி தமிழில் சொல்லுங்கள்.</span>
+            </button>
+            <button
+              type="button"
+              class="starter-chip"
+              data-prompt="How can this virtual assistant help me in English and Tamil?"
+            >
+              <span class="chip-title">Assistant Capabilities</span>
+              <span class="chip-text">How can this virtual assistant help me in English and Tamil?</span>
+            </button>
+            <button
+              type="button"
+              class="starter-chip"
+              data-prompt="AI மற்றும் Machine Learning கற்கத் தொடங்குவது எப்படி?"
+            >
+              <span class="chip-title">AI கற்றல் வழிகாட்டி</span>
+              <span class="chip-text">AI மற்றும் Machine Learning கற்கத் தொடங்குவது எப்படி?</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hands-Free Conversation Control Bar -->
+      <div id="voiceBanner" class="voice-banner hidden" role="status">
+        <span id="voiceBannerText">Hands-Free Voice Mode</span>
+        <button id="cancelVoiceBtn" class="banner-cancel-btn" type="button">
+          Stop Conversation
+        </button>
+      </div>
+
+      <!-- 3-State Circular AI Orb Visualization (Idle / Listening / AI Speaking) -->
+      <div id="voiceStage" class="voice-stage is-idle" role="status" aria-live="polite">
+        <div id="voiceOrb" class="voice-orb-wrap" aria-label="AI assistant idle">
+          <div class="ai-orb" aria-hidden="true">
+            <span class="ai-orb-pulse ai-orb-pulse-1"></span>
+            <span class="ai-orb-pulse ai-orb-pulse-2"></span>
+            <span class="ai-orb-pulse ai-orb-pulse-3"></span>
+            <span class="ai-orb-halo"></span>
+            <span class="ai-orb-ring"></span>
+            <span class="ai-orb-core"></span>
+          </div>
+        </div>
+        <span id="voiceStageLabel" class="voice-stage-label"></span>
+      </div>
+
+      <!-- Alert Banner for API/Speech notices -->
+      <div id="noticeBanner" class="notice-banner hidden" role="alert">
+        <span id="noticeBannerText"></span>
+        <button id="dismissNoticeBtn" class="banner-dismiss-btn" type="button" aria-label="Dismiss">
+          &times;
+        </button>
+      </div>
+
+      <!-- Composer -->
+      <footer class="composer-wrap">
+        <form id="chatForm" class="composer-form" novalidate>
+          <button
+            id="micBtn"
+            class="mic-btn"
+            type="button"
+            aria-label="Start hands-free voice conversation"
+            aria-pressed="false"
+            title="Start hands-free voice conversation (English or Tamil)"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+              <line x1="12" y1="19" x2="12" y2="23" />
+              <line x1="8" y1="23" x2="16" y2="23" />
+            </svg>
+          </button>
+
+          <textarea
+            id="messageInput"
+            class="composer-input"
+            rows="1"
+            maxlength="4000"
+            placeholder="Type a message in English or தமிழ்…"
+            aria-label="Chat message"
+          ></textarea>
+
+          <button
+            id="sendBtn"
+            class="send-btn"
+            type="submit"
+            aria-label="Send message"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+        <p class="composer-footnote">
+          API credentials remain secure on the FastAPI backend · Web Speech API voice support
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Courses Catalog Modal -->
+  <div id="coursesModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" class="modal-title">Ascent AI Technologies — Course Catalog</h2>
+          <p class="modal-subtitle">Loaded directly from verified backend course data</p>
+        </div>
+        <button id="closeCoursesBtn" class="icon-btn" type="button" aria-label="Close catalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="coursesModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
